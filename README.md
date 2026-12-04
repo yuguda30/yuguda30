@@ -142,18 +142,18 @@ Occasionally volunteered to assist students during Computer-Based Tests (CBT) an
 ### Cloud & Cybersecurity
 
 -   Microsoft Certified: Azure Fundamentals (AZ-900) --- Microsoft.
+-   3MTT Cloud Computing --- 3mtt
 -   Certified in Cybersecurity (CC) --- ISC2.
 -   Google Cybersecurity Professional Certificate.
 -   Introduction to Cybersecurity --- Cisco.
 
 ### Data, AI & Digital Skills
 
--   3MTT Data Analytics.
+-   Cisco Data Analytics Essentials.
 -   Google AI Essentials.
 -   Microsoft Career Essentials in Generative AI.
 -   Microsoft AI Skills Fest participation/badge.
 -   AWS Educate: Introduction to Generative AI.
--   Cisco Data Essentials.
 
 ### Networking & IT
 
@@ -165,10 +165,6 @@ Occasionally volunteered to assist students during Computer-Based Tests (CBT) an
 
 -   Responsible Data Management --- Nigeria Data Protection Commission
     (NDPC).
-
-> Keep this list aligned with the exact titles shown on your
-> certificates and badges. Add credential verification links where
-> available.
 
 ------------------------------------------------------------------------
 
