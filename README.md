@@ -68,18 +68,24 @@ project](https://github.com/yuguda30/ccse-102-azure-operations-cloud-security)
 My undergraduate research focused on phishing email detection using a
 hybrid CNN--MLP deep learning framework.
 
-[Read the published research](ADD_OFFICIAL_JOURNAL_LINK)
+[Read the published research](https://doi.org/10.33003/fjs-2026-1012-5654)
 
 ### CloudSentinel CyberAware
 
 A cybersecurity awareness initiative intended to help people understand
 common digital threats and adopt safer online practices.
 
+[View the
+project](https://yuguda30.github.io/cloudsentinel-cyberaware/)
+
 ### SME Compliance Assistant
 
 A software project exploring how a digital tool can help small and
 medium-sized businesses manage compliance-related information and
 processes.
+
+[View the
+project](https://github.com/yuguda30/cloudsentinel-compliance-assistant/)
 
 **Technologies:** Python, Flask and SQLite.
 
@@ -88,8 +94,8 @@ processes.
 A project focused on communicating information about Compressed Natural
 Gas (CNG), its use and related awareness.
 
-> Add repository links, implementation details and screenshots to these
-> project entries as the projects become ready for public viewing.
+[View the
+project](https://yuguda30.github.io/cng-awareness-platform/)
 
 ------------------------------------------------------------------------
 
