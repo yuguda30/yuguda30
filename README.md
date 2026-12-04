@@ -16,17 +16,17 @@ entrepreneurship.
 
 ## About Me
 
--   🎓 BSc Cybersecurity graduate from Al-Hikmah University.
--   ☁️ ICDFA Certified Cloud Security Engineer (CCSE) student.
--   🔐 Interested in cloud security, cybersecurity operations and
+-    BSc Cybersecurity graduate from Al-Hikmah University.
+-    ICDFA Certified Cloud Security Engineer (CCSE) student.
+-    Interested in cloud security, cybersecurity operations and
     infrastructure security.
--   🛡️ Building practical skills in Microsoft Azure and AWS.
--   📊 Background in data analytics and data management.
--   💻 Interested in Python, Linux, automation and security
+-    Building practical skills in Microsoft Azure and AWS.
+-    Background in data analytics and data management.
+-    Interested in Python, Linux, automation and security
     investigations.
--   📚 Co-author of published research on phishing email detection using
+-    Co-author of published research on phishing email detection using
     deep learning.
--   🚀 Interested in building useful technology projects and supporting
+-    Interested in building useful technology projects and supporting
     cybersecurity awareness.
 
 ------------------------------------------------------------------------
