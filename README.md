@@ -117,7 +117,7 @@ phishing email detection.
 
 ## Education & Practical Experience
 
-### BSc Cybersecurity — Al-Hikmah University
+### BSc Cyber Security — Al-Hikmah University
 
 Graduated with a Second Class Upper degree (CGPA: 4.33/5.00).
 
@@ -129,7 +129,7 @@ Awarded a Diploma in Cyber Security with **Merit**.
 
 **April–September 2025 | IT Support & Value-Added Services (VAS) Intern**
 
-Completed industrial training involving technical support, user troubleshooting, ICT training assistance and technical documentation. Gained practical exposure to Microsoft Office, Excel, Power BI, networking and cybersecurity practices.
+Completed industrial training involving technical support, user troubleshooting, ICT training assistance and technical documentation. Gained practical exposure to Microsoft Office, networking and cybersecurity practices.
 
 ### Community ICT Support & Volunteering — Deda Tech Hub
 
