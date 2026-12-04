@@ -104,8 +104,8 @@ The research explores the use of a hybrid deep learning approach for
 phishing email detection.
 
 -   **Journal:** FUDMA Journal of Sciences
--   **Publication link:** [Add official journal
-    link]( https://doi.org/10.33003/fjs-2026-1012-5654)
+-   **Publication link:** [ view
+    ]( https://doi.org/10.33003/fjs-2026-1012-5654)
 
 ------------------------------------------------------------------------
 
