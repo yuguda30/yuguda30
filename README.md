@@ -191,8 +191,6 @@ certifications unless a certificate or credential was issued.
 -   Topics included youth employability, enterprise development and
     business growth.
 
-### Google Developer Student Clubs (GDSC) --- Student Community Participation
-
 ### Google Developer Student Clubs (GDSC) — Event Participation and Learning
 
 Attend selected GDSC campus events, activities and learning programmes to gain knowledge, explore technology topics and learn from the developer community.
